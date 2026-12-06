@@ -1,0 +1,17 @@
+# Never commit imaging data, labels, spreadsheets, model weights or results
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pth
+*.pt
+*.xlsx
+*.xls
+*.csv
+*.dcm
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+predictions/
+__pycache__/
+*.pyc

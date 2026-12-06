@@ -1,0 +1,4 @@
+nnunetv2==2.8.1
+nibabel>=5
+numpy
+pandas
